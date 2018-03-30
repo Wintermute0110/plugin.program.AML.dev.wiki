@@ -6,11 +6,11 @@ Advance MAME Launcher is a MAME front end for Kodi. AML has support for both MAM
 
  1. [Installing AML](Getting-Started-Installation)
  2. [Getting started](Getting-Started)
- 3. [Glossary of terms](Getting-Started-ROM-Launchers)
- 4. [Browsing MAME machines](Getting-Started-Standalone-Launchers)
- 5. [Browsing Software Lists](Getting-Started-Favourites)
- 6. [MAME machine Favourites](Getting-Started-ROM-Collections)
- 7. [Software List Favourites](Getting-Started-Virtual-Launchers)
+ 3. [Glossary of terms](Getting-Glosary)
+ 4. [Browsing MAME machines](Getting-Browse-MAME-Machines)
+ 5. [Browsing Software Lists](Getting-Browse-SL-Items)
+ 6. [MAME machine Favourites](Getting-MAME-Machines-Favourites)
+ 7. [Software List Favourites](Getting-SL-Machines-Favourites)
  8. [Screenshot gallery](Getting-Started-Screenshot-Gallery)
 
 ### Advanced topics
