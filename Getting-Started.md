@@ -23,7 +23,7 @@ This is the recommended MAME directory layout. You have to create all the direct
 |  Directory  |  Notes     |
 | :---------  | :--------- |
 | `/home/kodi/AML-ROMs/`            | <sub>Place MAME arcade ROMs and BIOSes here</sub> |
-| <sub>`/home/kodi/AML-assets/`</sub>          | <sub>(Optional) Place MAME and Software Lists assets here</sub> |
+| `/home/kodi/AML-assets/`          | <sub>(Optional) Place MAME and Software Lists assets here</sub> |
 | <sub>/home/kodi/AML-assets/samples/</sub>    | <sub>(Optional) MAME sample ZIPs</sub> |
 | <sub>/home/kodi/AML-assets/artwork/</sub>    | <sub>(Optional) MAME artwork ZIPs</sub> |
 | <sub>/home/kodi/AML-CHDs/</sub>              | <sub>(Optional) Place the CHDs here</sub> |
@@ -40,7 +40,7 @@ This is the recommended MAME directory layout. You have to create all the direct
 | <sub>/home/kodi/AML-DATs/nplayers.ini</sub>  | <sub>(Optional) Number of players</sub> |
 | <sub>/home/kodi/AML-DATs/series.ini</sub>    | <sub>(Optional) Series catalog</sub> |
 
-Remember to update your mame.ini configuration file to point to the correct directories where you have placed your ROMs/CHDs. Otherwise MAME won't work at all.
+Remember to update your `mame.ini` configuration file to point to the correct directories where you have placed your ROMs/CHDs. Otherwise MAME won't work at all.
 
 You will need to modify your `mame.ini` like in this example:
 
@@ -77,27 +77,31 @@ Supported MAME ROM sets: AML currently supports split and non-merged sets. Merge
 
 ### Setting up MAME INI files (Optional)
 
-*Catver.ini*, **Catlist.ini**, `Genre.ini`, NPlayers.ini, Bestgames.ini and Series.ini are optional but recommended.
+`Catver.ini`, `Catlist.ini`, `Genre.ini`, `NPlayers.ini`, `Bestgames.ini` and `Series.ini` are optional but recommended.
 
- * If you configure Catver.ini then filter Machines by Category (Catver) becomes available. You can download catver.ini from progretto-SNAPS.
+ * If you configure `Catver.ini` then filter **Machines by Category (Catver)** becomes available. You can download `catver.ini` from [progretto-SNAPS]().
 
- * If you configure Catlist.ini then filter Machines by Category (Catlist) becomes available. You can download catver.ini from progretto-SNAPS.
+ * If you configure Catlist.ini then filter Machines by Category (Catlist) becomes available. You can download catver.ini from [progretto-SNAPS]().
 
- * If you configure Genre.ini then filter Machines by Category (Genre) becomes available. You can download catver.ini from progretto-SNAPS.
+ * If you configure Genre.ini then filter Machines by Category (Genre) becomes available. You can download catver.ini from [progretto-SNAPS]().
 
- * If you configure Nplayers.ini then filter Machines by Number of players becomes available. You can download this file from Arcade Belgium.
+ * If you configure Nplayers.ini then filter Machines by Number of players becomes available. You can download this file from [Arcade Belgium]().
 
- * If you configure Bestgames.ini then filter Machines by Score becomes available. You can download this file from progretto-SNAPS.
+ * If you configure Bestgames.ini then filter Machines by Score becomes available. You can download this file from [progretto-SNAPS]().
 
- * If you configure Series.ini then filter Machines by Series becomes available. You can download this file from progretto-SNAPS.
+ * If you configure Series.ini then filter Machines by Series becomes available. You can download this file from [progretto-SNAPS]().
 
+ 
 ### Setting up MAME DAT files (Optional)
 
 AML supports History.dat, MAMEInfo.dat, Gameinit.dat and Command.dat. All these files are optional.
 
  * You can download History.dat from Arcade History.
+
  * You can download MAMEInfo.dat from MASH's MAMEINFO.
+
  * You can download Gameinit.dat from progretto-SNAPS.
+
  * You can download Command.dat from progretto-SNAPS.
 
 
