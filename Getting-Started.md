@@ -22,23 +22,23 @@ This is the recommended MAME directory layout. You have to create all the direct
 
 |  Directory  |  Notes     |
 | :---------  | :--------- |
-| `/home/kodi/AML-ROMs/`            | <sub>Place MAME arcade ROMs and BIOSes here</sub> |
-| `/home/kodi/AML-assets/`          | <sub>(Optional) Place MAME and Software Lists assets here</sub> |
-| <sub>/home/kodi/AML-assets/samples/</sub>    | <sub>(Optional) MAME sample ZIPs</sub> |
-| <sub>/home/kodi/AML-assets/artwork/</sub>    | <sub>(Optional) MAME artwork ZIPs</sub> |
-| <sub>/home/kodi/AML-CHDs/</sub>              | <sub>(Optional) Place the CHDs here</sub> |
-| <sub>/home/kodi/AML-SL-ROMs/</sub>           | <sub>(Optional) Place the Software Lists ROMs here</sub> |
-| <sub>/home/kodi/AML-SL-CHDs/</sub>           | <sub>(Optional) Place the Software Lists CHDs here</sub> |
+| `/home/kodi/AML-ROMs/`              | <sub>Place MAME arcade ROMs and BIOSes here</sub> |
+| `/home/kodi/AML-assets/`            | <sub>(Optional) Place MAME and Software Lists assets here</sub> |
+| `/home/kodi/AML-assets/samples/`    | <sub>(Optional) MAME sample ZIPs</sub> |
+| `/home/kodi/AML-assets/artwork/`    | <sub>(Optional) MAME artwork ZIPs</sub> |
+| `/home/kodi/AML-CHDs/`              | <sub>(Optional) Place the CHDs here</sub> |
+| `/home/kodi/AML-SL-ROMs/`           | <sub>(Optional) Place the Software Lists ROMs here</sub> |
+| `/home/kodi/AML-SL-CHDs/`           | <sub>(Optional) Place the Software Lists CHDs here</sub> |
 | `/home/kodi/AML-DATs/bestgames.ini` | <sub>(Optional) Best games catalog</sub> |
 | `/home/kodi/AML-DATs/catlist.ini`   | <sub>(Optional) Catlist</sub> |
 | `/home/kodi/AML-DATs/catver.ini`    | <sub>(Optional) Catver</sub> |
-| <sub>/home/kodi/AML-DATs/command.dat</sub>   | <sub>(Optional) Command DAT</sub> |
-| <sub>/home/kodi/AML-DATs/gameinit.dat</sub>  | <sub>(Optional) Gameinit DAT</sub> |
-| <sub>/home/kodi/AML-DATs/genre.ini</sub>     | <sub>(Optional) Genre</sub> |
-| <sub>/home/kodi/AML-DATs/history.dat</sub>   | <sub>(Optional) History DAT</sub> |
-| <sub>/home/kodi/AML-DATs/mameinfo.dat</sub>  | <sub>(Optional) MAME Info DAT</sub> |
-| <sub>/home/kodi/AML-DATs/nplayers.ini</sub>  | <sub>(Optional) Number of players</sub> |
-| <sub>/home/kodi/AML-DATs/series.ini</sub>    | <sub>(Optional) Series catalog</sub> |
+| `/home/kodi/AML-DATs/command.dat`   | <sub>(Optional) Command DAT</sub> |
+| `/home/kodi/AML-DATs/gameinit.dat`  | <sub>(Optional) Gameinit DAT</sub> |
+| `/home/kodi/AML-DATs/genre.ini`     | <sub>(Optional) Genre</sub> |
+| `/home/kodi/AML-DATs/history.dat`   | <sub>(Optional) History DAT</sub> |
+| `/home/kodi/AML-DATs/mameinfo.dat`  | <sub>(Optional) MAME Info DAT</sub> |
+| `/home/kodi/AML-DATs/nplayers.ini`  | <sub>(Optional) Number of players</sub> |
+| `/home/kodi/AML-DATs/series.ini`    | <sub>(Optional) Series catalog</sub> |
 
 Remember to update your `mame.ini` configuration file to point to the correct directories where you have placed your ROMs/CHDs. Otherwise MAME won't work at all.
 
@@ -66,43 +66,55 @@ swpath                    software
 
 ### Setting up MAME ROMs
 
-Supported MAME ROM sets: AML currently supports split and non-merged sets. Merged sets are not supported at the moment.
+AML supports **merged**, **split** and **non-merged** ROM sets.
+
+Place your compressed ROMs ZIP archives in the `/home/kodi/AML-ROMs/` directory.
 
 
 ### Setting up MAME CHDs (Optional)
 
+AML supports **merged** and **split** CHD sets.
+
+Place you CHD files in the `/home/kodi/AML-CHDs/` directory. The CHD of a machine must be in a subdirectory with the same name as the machine. For example:
+
+```
+/home/kodi/AML-CHDs/sfiii/chd_name.chd
+```
+
 
 ### Setting up MAME Samples (Optional)
+
+Place the compressed Samples into the `` directory.
 
 
 ### Setting up MAME INI files (Optional)
 
-`Catver.ini`, `Catlist.ini`, `Genre.ini`, `NPlayers.ini`, `Bestgames.ini` and `Series.ini` are optional but recommended.
+All INI files are optional and enable additional MAME filters.
 
- * If you configure `Catver.ini` then filter **Machines by Category (Catver)** becomes available. You can download `catver.ini` from [progretto-SNAPS]().
+ * If you configure `Catver.ini` then filter **Machines by Category (Catver)** becomes available. You can download `catver.ini` from [progretto-SNAPS](http://www.progettosnaps.net/catver/).
 
- * If you configure Catlist.ini then filter Machines by Category (Catlist) becomes available. You can download catver.ini from [progretto-SNAPS]().
+ * If you configure Catlist.ini then filter Machines by Category (Catlist) becomes available. You can download catver.ini from [progretto-SNAPS](http://www.progettosnaps.net/catver/).
 
- * If you configure Genre.ini then filter Machines by Category (Genre) becomes available. You can download catver.ini from [progretto-SNAPS]().
+ * If you configure Genre.ini then filter Machines by Category (Genre) becomes available. You can download catver.ini from [progretto-SNAPS](http://www.progettosnaps.net/catver/).
 
- * If you configure Nplayers.ini then filter Machines by Number of players becomes available. You can download this file from [Arcade Belgium]().
+ * If you configure Nplayers.ini then filter Machines by Number of players becomes available. You can download this file from [Arcade Belgium](http://nplayers.arcadebelgium.be/).
 
- * If you configure Bestgames.ini then filter Machines by Score becomes available. You can download this file from [progretto-SNAPS]().
+ * If you configure Bestgames.ini then filter Machines by Score becomes available. You can download this file from [progretto-SNAPS](http://www.progettosnaps.net/bestgames/).
 
- * If you configure Series.ini then filter Machines by Series becomes available. You can download this file from [progretto-SNAPS]().
+ * If you configure Series.ini then filter Machines by Series becomes available. You can download this file from [progretto-SNAPS](http://www.progettosnaps.net/series/).
 
  
 ### Setting up MAME DAT files (Optional)
 
 AML supports History.dat, MAMEInfo.dat, Gameinit.dat and Command.dat. All these files are optional.
 
- * You can download History.dat from Arcade History.
+ * You can download History.dat from [Arcade History](https://www.arcade-history.com/?page=download).
 
- * You can download MAMEInfo.dat from MASH's MAMEINFO.
+ * You can download MAMEInfo.dat from [MASH's MAMEINFO](http://mameinfo.mameworld.info/).
 
- * You can download Gameinit.dat from progretto-SNAPS.
+ * You can download Gameinit.dat from [progretto-SNAPS](http://www.progettosnaps.net/gameinit/).
 
- * You can download Command.dat from progretto-SNAPS.
+ * You can download Command.dat from [progretto-SNAPS](http://www.progettosnaps.net/command/).
 
 
 ### Setting up MAME Assets (Optional)
@@ -111,37 +123,35 @@ Place MAME assets/artwork in the following directories:
 
 |  Directory  |  Notes     |
 | :---------  | :--------- |
-| <sub>`/home/kodi/AML-ROMs/`</sub>            | <sub>Place MAME arcade ROMs and BIOSes here</sub> |
-
-/home/kodi/AML-assets/artpreviews/   --> MAME artpreview PNG files
-/home/kodi/AML-assets/artwork/       --> MAME artwork ZIP files
-/home/kodi/AML-assets/cabinets/      --> MAME cabinets
-/home/kodi/AML-assets/clearlogos/    --> MAME clearlogos/wheels
-/home/kodi/AML-assets/cpanels/       --> MAME control panels
-/home/kodi/AML-assets/fanarts/       --> AML will create MAME Fanarts here
-/home/kodi/AML-assets/flyers/        --> MAME flyers
-/home/kodi/AML-assets/manuals/       --> MAME machine PDF/CBZ/CBR manuals
-/home/kodi/AML-assets/marquees/      --> MAME marquees
-/home/kodi/AML-assets/PCBs/          --> MAME PCBs
-/home/kodi/AML-assets/samples/       --> MAME Sample ZIP files
-/home/kodi/AML-assets/snaps/         --> MAME in-game screenshots
-/home/kodi/AML-assets/titles/        --> MAME title screenshots
-/home/kodi/AML-assets/videosnaps/    --> MAME trailers (MP4 format)
+| `/home/kodi/AML-assets/artpreviews/`   | <sub>MAME artpreview PNG files</sub> |
+| `/home/kodi/AML-assets/artwork/`       | <sub>MAME artwork ZIP files</sub> |
+| `/home/kodi/AML-assets/cabinets/`      | <sub>MAME cabinets</sub> |
+| `/home/kodi/AML-assets/clearlogos/`    | <sub>MAME clearlogos/wheels</sub> |
+| `/home/kodi/AML-assets/cpanels/`       | <sub>MAME control panels</sub> |
+| `/home/kodi/AML-assets/fanarts/`       | <sub>AML will create MAME Fanarts here</sub> |
+| `/home/kodi/AML-assets/flyers/`        | <sub>MAME flyers</sub> |
+| `/home/kodi/AML-assets/manuals/`       | <sub>MAME machine PDF/CBZ/CBR manuals</sub> |
+| `/home/kodi/AML-assets/marquees/`      | <sub>MAME marquees</sub> |
+| `/home/kodi/AML-assets/PCBs/`          | <sub>MAME PCBs</sub> |
+| `/home/kodi/AML-assets/samples/`       | <sub>MAME Sample ZIP files</sub> |
+| `/home/kodi/AML-assets/snaps/`         | <sub>MAME in-game screenshots</sub> |
+| `/home/kodi/AML-assets/titles/`        | <sub>MAME title screenshots</sub> |
+| `/home/kodi/AML-assets/videosnaps/`    | <sub>MAME trailers (MP4 format)</sub> |
 
 
 Note that the Software List artwork collections ZIP or Torrent files follow this naming scheme so you only have to decompress or copy the ZIP file/torrent in the appropiate directory.
 
 AML doesn't have (and never will have) asset/artwork scrapers. You can however download full MAME artwork collections from here:
 
- * Progretto SNAPs MAME Artwork The definitive place in the universe for MAME (and Software Lists) assets.
+ * [Progretto SNAPs MAME Artwork](http://www.progettosnaps.net/) The definitive place in the universe for MAME (and Software Lists) assets.
 
- * Internet Archive: The Internet Archive is full of treasures! Make sure you do a comprehensive search!
+ * [Internet Archive](https://archive.org/details/MameArtwork) The Internet Archive is full of treasures! Make sure you do a comprehensive search!
 
- * Pleasuredome Look for the MAME EXTRAs torrent. It includes a complete and up-to-date MAME artwork collection based on the contents of Progretto SNAPs (*).
+ * [Pleasuredome](http://www.pleasuredome.org.uk/) Look for the MAME EXTRAs torrent. It includes a complete and up-to-date MAME artwork collection based on the contents of Progretto SNAPs (*).
 
- * EmuMovies Has some good artwork collections for MAME (*).
+ * [EmuMovies](http://emumovies.com/) Has some good artwork collections for MAME (*).
 
- * HyperSpin Media Forum for HyperSpin users containing artpacks. Clearlogos are called 'Wheels' in HyperSpin parlance (*).
+ * [HyperSpin Media](http://www.hyperspin-fe.com/files/category/2-hyperspin-media/) Forum for HyperSpin users containing artpacks. Clearlogos are called 'Wheels' in HyperSpin parlance (*).
 
 (*) Registration Required
 
@@ -151,20 +161,20 @@ AML doesn't have (and never will have) asset/artwork scrapers. You can however d
 
 Software Lists hash path is a subdirectory inside the MAME installation directory which contains the Software Lists XML databases.
 
- * Linux users in Debian/Ubuntu it is typically located in /usr/share/games/mame/hash/.
+ * Linux users in Debian/Ubuntu it is typically located in `/usr/share/games/mame/hash/`.
 
- * Windows users if you installed MAME in E:\MAME then the Software Lists hash path would be located in E:\MAME\hash\.
-
+ * Windows users if you installed MAME in E:\MAME then the Software Lists hash path would be located in `E:\MAME\hash\`.
 
 The Software Lists ROMs/CHDs must be in a subdirectory whose name must match each Software List name, like in the following example:
-Code:
+
+```
 /home/kodi/AML-SL-ROMs/32x/game_1.zip      --> ROMs for 32x Software List
 /home/kodi/AML-SL-ROMs/32x/game_2.zip      
 ...
 /home/kodi/AML-SL-ROMs/megadriv/game_1.zip --> ROMs for megadriv Software List
 /home/kodi/AML-SL-ROMs/megadriv/game_2.zip
 ...
-
+```
 
 ### Setting up Software Lists CHDs (Optional)
 
@@ -172,27 +182,22 @@ Code:
 
 ### Setting up Software Lists Assets (Optional)
 
-
 |  Directory  |  Notes     |
 | :---------  | :--------- |
-| <sub>`/home/kodi/AML-ROMs/`</sub>            | <sub>Place MAME arcade ROMs and BIOSes here</sub> |
-/home/kodi/AML-assets/covers_SL/     --> Software Lists covers/boxfronts
-/home/kodi/AML-assets/fanarts_SL/    --> AML will create SL Fanarts here
-/home/kodi/AML-assets/manuals_SL/    --> SL items PDF/CBZ/CBR manuals
-/home/kodi/AML-assets/snaps_SL/      --> Software Lists in-game screenshots
-/home/kodi/AML-assets/titles_SL/     --> Software Lists in-game screenshots
-/home/kodi/AML-assets/videosnaps_SL/ --> Software Lists trailers (MP4 format)
-
+| `/home/kodi/AML-assets/covers_SL/`     | <sub>Software Lists covers/boxfronts</sub> |
+| `/home/kodi/AML-assets/fanarts_SL/`    | <sub>AML will create SL Fanarts here</sub> |
+| `/home/kodi/AML-assets/manuals_SL/`    | <sub>SL items PDF/CBZ/CBR manuals</sub> |
+| `/home/kodi/AML-assets/snaps_SL/`      | <sub>Software Lists in-game screenshots</sub> |
+| `/home/kodi/AML-assets/titles_SL/`     | <sub>Software Lists in-game screenshots</sub> |
+| `/home/kodi/AML-assets/videosnaps_SL/` | <sub>Software Lists trailers (MP4 format)</sub> |
 
 MAME machines have a broad range of assets, including Cabinets, Clearlogos, Control Panels, Flyers, PCBs, in-game snaps and title screenshots. Software Lists, however, only have Covers/Boxfronts, in-game snaps and title screenshots. The covers, snaps and titles of each software list must be in their own subdirectory like in this example:
 
-Code:
-/home/kodi/AML-assets/covers_SL/32x/       --> Covers for 32x Software List
-/home/kodi/AML-assets/covers_SL/megadriv/  --> Covers for megadriv Software List
-...
-/home/kodi/AML-assets/snaps_SL/32x/        --> Snaps for 32x Software List
-/home/kodi/AML-assets/snaps_SL/megadriv/   --> Snaps for megadriv Software List
-...
+| :---------  | :--------- |
+| `/home/kodi/AML-assets/covers_SL/32x/`      | <sub>Covers for 32x Software List</sub> |
+| `/home/kodi/AML-assets/covers_SL/megadriv/` | <sub>Covers for megadriv Software List</sub> |
+| `/home/kodi/AML-assets/snaps_SL/32x/`       | <sub>Snaps for 32x Software List</sub> |
+| `/home/kodi/AML-assets/snaps_SL/megadriv/`  | <sub>Snaps for megadriv Software List</sub> |
 
 
 ### Setting up AML (Easy mode)
