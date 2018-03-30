@@ -29,9 +29,9 @@ This is the recommended MAME directory layout. You have to create all the direct
 | <sub>/home/kodi/AML-CHDs/</sub>              | <sub>(Optional) Place the CHDs here</sub> |
 | <sub>/home/kodi/AML-SL-ROMs/</sub>           | <sub>(Optional) Place the Software Lists ROMs here</sub> |
 | <sub>/home/kodi/AML-SL-CHDs/</sub>           | <sub>(Optional) Place the Software Lists CHDs here</sub> |
-| <sub>/home/kodi/AML-DATs/bestgames.ini</sub> | <sub>(Optional) Best games catalog</sub> |
-| <sub>/home/kodi/AML-DATs/catlist.ini</sub>   | <sub>(Optional) Catlist</sub> |
-| <sub>/home/kodi/AML-DATs/catver.ini</sub>    | <sub>(Optional) Catver</sub> |
+| `/home/kodi/AML-DATs/bestgames.ini` | <sub>(Optional) Best games catalog</sub> |
+| `/home/kodi/AML-DATs/catlist.ini`   | <sub>(Optional) Catlist</sub> |
+| `/home/kodi/AML-DATs/catver.ini`    | <sub>(Optional) Catver</sub> |
 | <sub>/home/kodi/AML-DATs/command.dat</sub>   | <sub>(Optional) Command DAT</sub> |
 | <sub>/home/kodi/AML-DATs/gameinit.dat</sub>  | <sub>(Optional) Gameinit DAT</sub> |
 | <sub>/home/kodi/AML-DATs/genre.ini</sub>     | <sub>(Optional) Genre</sub> |
