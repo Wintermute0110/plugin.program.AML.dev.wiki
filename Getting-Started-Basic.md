@@ -40,15 +40,15 @@ Place your compressed ROMs ZIP archives in the `/home/kodi/AML-ROMs/` directory.
 
  1. Install and run AML for the first time.
 
- 2. Open AML settings, in the tab Paths configure the MAME executable and the ROMs path.
+ 2. Open **AML addon settings**, in the tab **Paths** configure the **MAME executable** and the **ROM path**.
 
- 3. (Optional) Configure the MAME assets path, MAME CHDs path, Software Lists hash path, Software Lists ROMs path, Software Lists CHDs path, Samples path, Catver.ini path, Catlist.ini path, Genre.ini path, nplayers.ini, bestgames.ini, series.ini.
+ 4. In AML root window select any item, open the context menu, select **Setup plugin**. Execute, in consecutive order:
 
- 4. In AML root window select any item, open the context menu, select "Setup plugin". Execute, in consecutive order:
+     1. **Extract MAME.xml ...** extracts the MAME.xml database from MAME and counts the number of MAME machines.
 
-     1. Extract MAME.xml ... extracts the MAME.xml database from MAME.
+     2. **Build all databases** converts the MAME XML database into JSON format, strips out unneeded information to boost performance, generates the filter parent/clone lists and processes the Software List XML databases.
 
-     2. Build all databases converts the MAME XML database into JSON format, strips out unneeded information to boost performance, generates the filter parent/clone lists and processes the Software List XML databases.
+     3. **Scan everyting** scans your MAME machine ROMs and sets all tags having a `?` to the appropriate value.
 
-If everything is OK you are now able to navigate all MAME ROMs (arcade/computer machines and Software Lists).
+Once the databases have been build you can start browsing all the MAME machines and launch machines. However, since you have not configured the INI files some of the filters in the root windows won't be available. MAME machines won't have any artwork displayed as well.
 
