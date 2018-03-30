@@ -13,8 +13,10 @@ If you followed the steps in the [installation](Getting-Started-Installation) yo
 [Setting up Software Lists CHDs (Optional)](./Getting-Started#running-ael-for-the-first-time)  
 [Setting up Software Lists Assets (Optional)](./Getting-Started#running-ael-for-the-first-time)  
 
-[Setting up AML (Easy mode)](./Getting-Started#running-ael-for-the-first-time)  
-[Setting up AML (Advanced mode)](./Getting-Started#running-ael-for-the-first-time)  
+[Setting up AML (Easy mode)](./Getting-Started#setting-up-aml-easy-mode)  
+[Setting up AML (Advanced mode)](./Getting-Started#setting-up-aml-advanced-mode)  
+
+
 
 ### Recommended directory layout
 
@@ -193,6 +195,7 @@ The Software Lists ROMs/CHDs must be in a subdirectory whose name must match eac
 
 MAME machines have a broad range of assets, including Cabinets, Clearlogos, Control Panels, Flyers, PCBs, in-game snaps and title screenshots. Software Lists, however, only have Covers/Boxfronts, in-game snaps and title screenshots. The covers, snaps and titles of each software list must be in their own subdirectory like in this example:
 
+|  Directory  |  Notes     |
 | :---------  | :--------- |
 | `/home/kodi/AML-assets/covers_SL/32x/`      | <sub>Covers for 32x Software List</sub> |
 | `/home/kodi/AML-assets/covers_SL/megadriv/` | <sub>Covers for megadriv Software List</sub> |
