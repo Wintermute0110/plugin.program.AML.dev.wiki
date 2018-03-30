@@ -22,7 +22,7 @@ This is the recommended MAME directory layout. You have to create all the direct
 
 |  Directory  |  Notes     |
 | :---------  | :--------- |
-| <sub>`/home/kodi/AML-ROMs/`</sub>            | <sub>Place MAME arcade ROMs and BIOSes here</sub> |
+| `/home/kodi/AML-ROMs/`            | <sub>Place MAME arcade ROMs and BIOSes here</sub> |
 | <sub>`/home/kodi/AML-assets/`</sub>          | <sub>(Optional) Place MAME and Software Lists assets here</sub> |
 | <sub>/home/kodi/AML-assets/samples/</sub>    | <sub>(Optional) MAME sample ZIPs</sub> |
 | <sub>/home/kodi/AML-assets/artwork/</sub>    | <sub>(Optional) MAME artwork ZIPs</sub> |
@@ -129,11 +129,15 @@ Note that the Software List artwork collections ZIP or Torrent files follow this
 
 AML doesn't have (and never will have) asset/artwork scrapers. You can however download full MAME artwork collections from here:
 
-    Progretto SNAPs MAME Artwork The definitive place in the universe for MAME (and Software Lists) assets.
-    Internet Archive: The Internet Archive is full of treasures! Make sure you do a comprehensive search!
-    Pleasuredome Look for the MAME EXTRAs torrent. It includes a complete and up-to-date MAME artwork collection based on the contents of Progretto SNAPs (*).
-    EmuMovies Has some good artwork collections for MAME (*).
-    HyperSpin Media Forum for HyperSpin users containing artpacks. Clearlogos are called 'Wheels' in HyperSpin parlance (*).
+ * Progretto SNAPs MAME Artwork The definitive place in the universe for MAME (and Software Lists) assets.
+
+ * Internet Archive: The Internet Archive is full of treasures! Make sure you do a comprehensive search!
+
+ * Pleasuredome Look for the MAME EXTRAs torrent. It includes a complete and up-to-date MAME artwork collection based on the contents of Progretto SNAPs (*).
+
+ * EmuMovies Has some good artwork collections for MAME (*).
+
+ * HyperSpin Media Forum for HyperSpin users containing artpacks. Clearlogos are called 'Wheels' in HyperSpin parlance (*).
 
 (*) Registration Required
 
@@ -143,8 +147,9 @@ AML doesn't have (and never will have) asset/artwork scrapers. You can however d
 
 Software Lists hash path is a subdirectory inside the MAME installation directory which contains the Software Lists XML databases.
 
-    Linux users in Debian/Ubuntu it is typically located in /usr/share/games/mame/hash/.
-    Windows users if you installed MAME in E:\MAME then the Software Lists hash path would be located in E:\MAME\hash\.
+ * Linux users in Debian/Ubuntu it is typically located in /usr/share/games/mame/hash/.
+
+ * Windows users if you installed MAME in E:\MAME then the Software Lists hash path would be located in E:\MAME\hash\.
 
 
 The Software Lists ROMs/CHDs must be in a subdirectory whose name must match each Software List name, like in the following example:
@@ -188,23 +193,23 @@ Code:
 
 ### Setting up AML (Easy mode)
 
-1) Install and run AML for the first time.
+ 1. Install and run AML for the first time.
 
-2) Open AML settings, in the tab Paths configure the MAME executable and the ROMs path.
+ 2. Open AML settings, in the tab Paths configure the MAME executable and the ROMs path.
 
-3) (Optional) Configure the MAME assets path, MAME CHDs path, Software Lists hash path, Software Lists ROMs path, Software Lists CHDs path, Samples path, Catver.ini path, Catlist.ini path, Genre.ini path, nplayers.ini, bestgames.ini, series.ini.
+ 3. (Optional) Configure the MAME assets path, MAME CHDs path, Software Lists hash path, Software Lists ROMs path, Software Lists CHDs path, Samples path, Catver.ini path, Catlist.ini path, Genre.ini path, nplayers.ini, bestgames.ini, series.ini.
 
-4) In AML root window select any item, open the context menu, select "Setup plugin". Execute, in consecutive order:
+ 4. In AML root window select any item, open the context menu, select "Setup plugin". Execute, in consecutive order:
 
-4.1) Extract MAME.xml ... extracts the MAME.xml database from MAME.
+     1. Extract MAME.xml ... extracts the MAME.xml database from MAME.
 
-4.2) Build all databases converts the MAME XML database into JSON format, strips out unneeded information to boost performance, generates the filter parent/clone lists and processes the Software List XML databases.
+     2. Build all databases converts the MAME XML database into JSON format, strips out unneeded information to boost performance, generates the filter parent/clone lists and processes the Software List XML databases.
 
-4.3) Scan everyting scans your MAME machine ROMs, CHDs and Samples, Software Lists ROMs and CHDs, and MAME machines and Software Lists assets/artwork. Sets all tags having a ? to the appropriate value.
+     3. Scan everyting scans your MAME machine ROMs, CHDs and Samples, Software Lists ROMs and CHDs, and MAME machines and Software Lists assets/artwork. Sets all tags having a ? to the appropriate value.
 
 If everything is OK you are now able to navigate all MAME ROMs (arcade/computer machines and Software Lists).
 
 
 ### Setting up AML (Advanced mode)
 
-The *Setup plugin*, **Step by step ...** menu allows you to execute the AML database setup process step by step, as opposed to automatically. For example, if you install/copy new MAME assets you can execute "Scan MAME assets/artwork ..." to bring the MAME machine artwork database up-to-date. Alternatively, you can run Scan everyting to bring all ROMs/assets databases up-to-date but it will take much longer.
+The `Setup plugin`, `Step by step ...` menu allows you to execute the AML database setup process step by step, as opposed to automatically. For example, if you install/copy new MAME assets you can execute `Scan MAME assets/artwork ...` to bring the MAME machine artwork database up-to-date. Alternatively, you can run Scan everyting to bring all ROMs/assets databases up-to-date but it will take much longer.
