@@ -34,10 +34,10 @@ The answer is that you can use both! AML and AEL have been designed to work in t
 
 [size=large][b][color=#6b8e23]Installation & Downloads[/color][/b][/size]
 
-[url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.4.zip][img]https://github.com/Wintermute0110/plugin.program.AML/wiki/shots/aml-dl.png[/img][/url]
-Current Stable Version: [color=#1e90ff][url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.4.zip]0.9.4[/url][/color]
+[url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.5.zip][img]https://github.com/Wintermute0110/plugin.program.AML/wiki/shots/aml-dl.png[/img][/url]
+Current Stable Version: [color=#1e90ff][url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.5.zip]0.9.5[/url][/color]
 
-[b]NOTE[/b] If you are upgrading to AML 0.9.4 from a previous version make sure you read the release notes first!
+[b]NOTE[/b] If you are upgrading to AML 0.9.5 from a previous version make sure you read the release notes first!
 
 [size=small]Development builds are also available from GitHub by clicking [url=https://github.com/Wintermute0110/plugin.program.AML]HERE.[/url][/size]
 
