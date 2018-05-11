@@ -10,7 +10,7 @@ Some of the most important new features are ...
 
 [color=#0020ff][b]Option to disable the ROM/Asset cache[/b][/color]
 
-AML 0.9.4 intorduced the ROM/Asset cache. This cache speeds up the plugin considerably but the price to pay is that the cache must be regenerated any time a change is made to the database. Also, the cache requires the creation of about 12,000 JSON files. AML 0.9.5 by default has this cache disabled, which slows down the plugin a bit. However, you can enable/disable and any time. Just remember to regenerate the cache manually after enabling it if you disabled it previously.
+AML 0.9.4 introduced the ROM/Asset cache. This cache speeds up the plugin considerably but the price to pay is that the cache must be regenerated any time a change is made to the database. Also, the cache requires the creation of about 12,000 JSON files. AML 0.9.5 by default has this cache disabled, which slows down the plugin a bit. However, you can enable/disable and any time. Just remember to regenerate the cache manually after enabling it if you disabled it previously.
 
 [color=#0020ff][b]Check AML configuration[/b][/color]
 
@@ -22,7 +22,7 @@ The PDF Manual viewer has been improved a lot! Now AML is capable of opening and
 
 [color=#0020ff][b]ROM and CHD auditor[/b][/color]
 
-Several bugs have been fixed in the ROM Auditor and now I can proudly say that it works well. AML has been extensevely tested with a full ROM Split set and CHD Merged set. If you have different sets and the auditor does strange things please report a bug.
+Several bugs have been fixed in the ROM Auditor and now I can proudly say that it works well. AML has been extensively tested with a full ROM Split set and CHD Merged set. If you have different sets and the auditor does strange things please report a bug.
 
 [size=large][color=#0020ff]Upgrading AML from 0.9.4 to 0.9.5[/color][/size]
 
@@ -45,7 +45,7 @@ On Windows, [inline]PLUGIN_DATA_DIRECTORY[/inline] is is located in [inline]C:\U
 FEATURE  CRC32 hash collision detector for MAME and SL ROMs.
 
 FEATURE  MAME ROM and asset cache disable by default. They may be enabled by user that want to
-         increase the loading speed. This will be very useful for develpment because
+         increase the loading speed. This will be very useful for development because
          cache rebuilding takes a long time.
 
 FEATURE  Check if AML configuration is OK or not, and warn the user about warnings/errors.
