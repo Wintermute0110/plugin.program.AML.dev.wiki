@@ -21,11 +21,11 @@ Advanced MAME Launcher is a MAME front-end for Kodi. It supports both MAME arcad
 [*]Custom MAME machine filters. The filters are configured by editing an XML file and enable having your custom game lists with no ROM/artwork duplicates.
 [*]Integrated addon configuration checker.
 [*]Extensive number of statistical information, ROM scanner and ROM auditor reports. These reports can be read with the context menu or as an external TXT files.
-[*]Integrated PDF Manual reader. PDF Manuals must be composed of scanned images (99% of the game manuals fall into this category).
 [*]Export any MAME filter, including the MAME Favourites or any MAME custom filter, into an Advanced Emulator Launcher virtual launcher. This enables conveniently browsing your fine-tuned MAME machines from AEL without ROM or asset duplicates in your setup.
+[*]Integrated PDF Manual reader. PDF Manuals must be composed of scanned images (99% of the game manuals fall into this category).
 [*](*) Integrated CBR/CBZ Manual reader.
-[*](*) Display the most played ROMs for MAME and Software List items.
-[*](*) Display the last played ROMs for MAME and Software List items.
+[*]Display the most played ROMs for MAME and Software List items.
+[*]Display the last played ROMs for MAME and Software List items.
 [/list]
 
 (*) Planned features, not implemented yet.
@@ -44,10 +44,10 @@ The answer is that you can use both! AML and AEL have been designed to work in t
 
 [size=large][b][color=#6b8e23]Installation & Downloads[/color][/b][/size]
 
-[url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.5.zip][img]https://github.com/Wintermute0110/plugin.program.AML/wiki/shots/aml-dl.png[/img][/url]
-Current Stable Version: [color=#1e90ff][url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.5.zip]0.9.5[/url][/color]
+[url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.6.zip][img]https://github.com/Wintermute0110/plugin.program.AML/wiki/shots/aml-dl.png[/img][/url]
+Current Stable Version: [color=#1e90ff][url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.6.zip]0.9.6[/url][/color]
 
-[b]NOTE[/b] If you are upgrading to AML 0.9.5 from a previous version make sure you read the Release Notes first! The Release Notes links are in the third post of this thread.
+[b]NOTE[/b] If you are upgrading to AML 0.9.6 from a previous version make sure you read the Release Notes first! The Release Notes links are in the third post of this thread.
 
 [size=small]Development builds are also available from GitHub by clicking [url=https://github.com/Wintermute0110/plugin.program.AML]HERE.[/url][/size]
 
