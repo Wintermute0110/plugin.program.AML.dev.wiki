@@ -44,10 +44,10 @@ The answer is that you can use both! AML and AEL have been designed to work in t
 
 [size=large][b][color=#6b8e23]Installation & Downloads[/color][/b][/size]
 
-[url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.7.zip][img]https://github.com/Wintermute0110/plugin.program.AML/wiki/shots/aml-dl.png[/img][/url]
-Current Stable Version: [color=#1e90ff][url=https://github.com/Wintermute0110/repository.wintermute0110/raw/master/plugin.program.AML/plugin.program.AML-0.9.7.zip]0.9.7[/url][/color]
+[url=https://mirrors.kodi.tv/addons/krypton/plugin.program.AML/plugin.program.AML-0.9.8.zip][img]https://github.com/Wintermute0110/plugin.program.AML/wiki/shots/aml-dl.png[/img][/url]
+Current Stable Version: [color=#1e90ff][url=https://mirrors.kodi.tv/addons/krypton/plugin.program.AML/plugin.program.AML-0.9.8.zip]0.9.8[/url][/color]
 
-[b]NOTE[/b] If you are upgrading to AML 0.9.7 from a previous version make sure you read the Release Notes first! The Release Notes links are in the third post of this thread.
+[b]NOTE[/b] If you are upgrading to AML 0.9.8 from a previous version make sure you read the Release Notes first! The Release Notes links are in the third post of this thread.
 
 [size=small]Development builds are also available from GitHub by clicking [url=https://github.com/Wintermute0110/plugin.program.AML]HERE.[/url][/size]
 
