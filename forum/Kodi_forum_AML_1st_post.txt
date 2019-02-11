@@ -44,12 +44,11 @@ The answer is that you can use both! AML and AEL have been designed to work in t
 
 [size=large][b][color=#6b8e23]Installation & Downloads[/color][/b][/size]
 
-[url=https://mirrors.kodi.tv/addons/krypton/plugin.program.AML/plugin.program.AML-0.9.8.zip][img]https://github.com/Wintermute0110/plugin.program.AML/wiki/shots/aml-dl.png[/img][/url]
-Current Stable Version: [color=#1e90ff][url=https://mirrors.kodi.tv/addons/krypton/plugin.program.AML/plugin.program.AML-0.9.8.zip]0.9.8[/url][/color]
+AML is now available on the [b]Kodi Official Addon Repository[/b]. To install it, go to [b]Settings[/b] and then to [b]Addon settings[/b], [b]Install from repository[/b].
 
 [b]NOTE[/b] If you are upgrading to AML 0.9.8 from a previous version make sure you read the Release Notes first! The Release Notes links are in the third post of this thread.
 
-[size=small]Development builds are also available from GitHub by clicking [url=https://github.com/Wintermute0110/plugin.program.AML]HERE.[/url][/size]
+[size=small]Development builds are also available from GitHub by clicking [url=https://github.com/Wintermute0110/plugin.program.AML.dev]HERE.[/url] You can have both the stable version and the development version installed on the same machine.[/size]
 
 [size=large][b][color=#6b8e23]Getting Started[/color][/b][/size]
 
@@ -57,7 +56,7 @@ Current Stable Version: [color=#1e90ff][url=https://mirrors.kodi.tv/addons/krypt
 
 If you need help setting up MAME in Linux or Windows you have a some good tutorials [url=http://easyemu.mameworld.info/mameguide/mameguide.html]here[/url], [url=http://www.mameguide.info/index.html]here[/url] and [url=http://choccyhobnob.com/articles/demystifying-mame-roms/]here[/url]. You can also ask questions about how to setup MAME in this thread but [i]please[/i] try to read the tutorials first in order not to ask the same basic questions again and again.
 
-Supported [url=http://docs.mamedev.org/usingmame/aboutromsets.html]MAME ROM sets[/url]: AML currently supports [b]split[/b] and [b]non-merged[/b] sets. [b]Merged[/b] sets are not supported at the moment.
+Supported [url=http://docs.mamedev.org/usingmame/aboutromsets.html]MAME ROM sets[/url]: AML currently supports [b]Merged[/b], [b]Split[/b], and [b]Fully Non-Merged[/b].
 
 This is the recommended MAME directory layout. You have to create all the directories yourself, AML does not create any directory automatically.
 [code]/home/kodi/AML-ROMs/                --> Place MAME arcade ROMs and BIOSes here
@@ -78,7 +77,7 @@ This is the recommended MAME directory layout. You have to create all the direct
 /home/kodi/AML-assets/command.dat   --> Command DAT (optional)[/code]
 
 Catver.ini, Catlist.ini, Genre.ini, NPlayers.ini, Bestgames.ini and Series.ini are optional but recommended.
- 
+
 [list]
 [*]If you configure Catver.ini then filter [i]Machines by Category (Catver)[/i] becomes available. You can download catver.ini [url=http://www.progettosnaps.net/catver/]from progretto-SNAPS[/url].
 [*]If you configure Catlist.ini then filter [i]Machines by Category (Catlist)[/i] becomes available. You can download catver.ini [url=http://www.progettosnaps.net/catver/]from progretto-SNAPS[/url].
