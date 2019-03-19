@@ -1,42 +1,40 @@
-If you followed the steps in the [installation](Getting-Started-Installation) you should have a up and running Advanced Emulator Launcher plugin. Now it is time to configure it.
-
+This page describes the minimal steps to get a working Advanced MAME Launcher information.
 
 #### Table of Contents
 [Recommended directory layout](./Getting-Started#recommended-directory-layout)  
-[Setting up MAME ROMs](./Getting-Started#setting-up-mame-roms)  
-
-[Setting up AML (Easy mode)](./Getting-Started#setting-up-aml-easy-mode)  
-
+[Notes for Windows users](./Getting-Started#setting-up-aml-easy-mode)  
+[Configuring AML](./Getting-Started#setting-up-mame-roms)  
+[Setting up AML](./Getting-Started#setting-up-aml-easy-mode)  
 
 ### Recommended directory layout
 
 This is the recommended MAME directory layout. You have to create all the directories yourself, AML does not create any directory automatically.
 
-|  Directory  |  Notes     |
-| :---------  | :--------- |
-| `/home/kodi/AML-ROMs/`              | <sub>Place MAME arcade ROMs and BIOSes here</sub> |
+|  Directory             |  Notes     |
+| :---------             | :--------- |
+| `/home/kodi/AML-ROMs/` | <sub>Place MAME arcade ROMs and BIOSes here</sub> |
 
-Remember to update your `mame.ini` configuration file to point to the correct directories where you have placed your ROMs/CHDs. Otherwise MAME won't work at all.
-
-You will need to modify your `mame.ini` like in this example:
+Remember to update your `mame.ini` configuration file to point to the correct directories where you have placed your ROMs/CHDs. Otherwise MAME won't work at all. If you are runing MAME as the `kodi` user then `mame.ini` will be located in `/home/kodi/.mame/mame.ini`
 
 ```
+...
 #
 # CORE SEARCH PATH OPTIONS
 #
 homepath                  .
-rompath                   roms
+rompath                   /home/kodi/AML-ROMs
+...
 ```
 
+### Notes for Windows users
 
-### Setting up MAME ROMs
+### Configuring AML
 
 AML supports **merged**, **split** and **non-merged** ROM sets.
 
 Place your compressed ROMs ZIP archives in the `/home/kodi/AML-ROMs/` directory.
 
-
-### Setting up AML (Easy mode)
+### Setting up AML
 
  1. Install and run AML for the first time.
 
@@ -51,4 +49,3 @@ Place your compressed ROMs ZIP archives in the `/home/kodi/AML-ROMs/` directory.
      3. **Scan everyting** scans your MAME machine ROMs and sets all tags having a `?` to the appropriate value.
 
 Once the databases have been build you can start browsing all the MAME machines and launch machines. However, since you have not configured the INI files some of the filters in the root windows won't be available. MAME machines won't have any artwork displayed as well.
-

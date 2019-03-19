@@ -1,30 +1,47 @@
 ### Things you need
 
- * A running [Kodi](https://kodi.tv/) installation. AML has been developed in [Kodibuntu](http://kodi.wiki/view/Kodibuntu) but has been tested and should run on any platform Kodi supports expect Android.
-   
- * A working MAME installation.
+ * A running [Kodi](https://kodi.tv/) installation. Currently AML works well on Linux and Windows.
+
+ * A working MAME installation. This includes the MAME program and associated files, the ROM ZIP files and the ROM artwork.
 
 ### Installing the stable version
 
-Go to the [AML ZIP repository](https://github.com/Wintermute0110/repository.wintermute0110/tree/master/plugin.program.AML) and download the ZIP file of the AML version you want to install. To install AML, in Kodi home screen go to `Addons`, then browse to the top and click on the `box` icon to open the `Add-on browser` window. There, click on `Install from zip file` and browse and select the AML addon ZIP file.
-
-If you get a warning message dialog `For security, installation of add-ons from unknown sources is disabled.` then click on `Settings` button and then activate the option `Unknown sources`.
-
-Note that this instructions are for the default Kodi skin Estuary. In other skins menu names could be slightly different.
+Advanced MAME Launcher is now available in the
+[Kodi Official Addon repository](https://kodi.tv/addon/plugins-program-add-ons/advanced-mame-launcher-0).
+To install the latests release AML version follow the instructions in the
+[Kodi wiki](https://kodi.wiki/view/Add-on_manager). Advanced MAME Launcher is inside the
+category **Program add-ons**.
 
 ### Installing the development version from Github
 
- 1. **Download the plugin** Go to AEL Github [main page](https://github.com/Wintermute0110/plugin.program.AML/). Then click on `Clone or download` button, then `Download ZIP`. This will download a ZIP file named `plugin.program.AML-master.zip`.
+The development version of AML is a separate addon from the stable version. Both can be
+coinstalled on the same Kodi machine and won't interfere with each other. In other words,
+changing settings in the development version will not affect your stable AML installation.
 
- 2. **Decompress the ZIP file** using your favourite ZIP utility. A new directory `plugin.program.AML-master`
-    will be created.
- 
- 3. **Rename** the directory from `plugin.program.AML-master` to `plugin.program.AML`.
- 
- 4. **Compress** `plugin.program.AML` into `plugin.program.AML.zip`.
+The name of the AML stable version is **Advanced MAME Launcher** and the name of the
+development version is **Advanced MAME Launcher (dev version)**.
 
- 5. **Install in Kodi** Open Kodi. Go to `System`, `Add-ons`, `Install from zip file`. A file selector dialog opens. Browse your files and select the ZIP file `plugin.program.AML.zip`.
- 
+It is important that you follow this instructions or the Advanced MAME Launcher development
+version won't work well.
+
+  1) In this page click on the green button `Clone or Download` --> `Download ZIP`
+
+  2) Uncompress this ZIP file. This will create a folder named `plugin.program.AML.dev-master`
+
+  3) Rename that folder to `plugin.program.AML.dev`.
+
+  4) Compress that folder again into a ZIP file named `plugin.program.AML.dev.zip`.
+
+  5) In Kodi, use that ZIP file (and not the original one) to install the addon.
+
+  6) If you get a warning message dialog `For security, installation of add-ons from
+     unknown sources is disabled.` then click on `Settings` button and then activate
+     the option `Unknown sources`.
+
 ### Updating AML
 
-From time to time newer versions of the plugin will be released. To update AEL just follow the steps of the previous section.
+From time to time newer versions of AML will be released. If you are running the stable version of the addon installed from the Kodi Official Addon repository then AML will be updated automatically. After the upgrade, sometimes you will need to do something to complete the upgrade process. For example, rebuild the databases. Have a look at the release notes in [Advanced MAME Launcher thread](https://forum.kodi.tv/showthread.php?tid=304186) in the Kodi forum.
+
+If you are running the development version you need to manually do the upgrade.
+
+If you are upgrading MAME, your ROMs or the assets, then have a look to [Upgrading MAME, ROMs or Assets](Upgrading-MAME,-ROMs-or-Assets).
