@@ -1,23 +1,23 @@
 This page describes how to configure AML with all the features and options available. Depending on the features you need, you may choose which of the optional features you want although it is recommended that you setup everything.
 
 #### Table of Contents
-[Recommended directory layout](./Getting-Started#recommended-directory-layout)  
-[Notes for Windows users](./Getting-started-bare-minimum#notes-for-Windows-users)  
+[Recommended directory layout](#recommended-directory-layout)  
+[Notes for Windows users](#notes-for-Windows-users)  
 
-[Setting up MAME ROMs](./Getting-Started#setting-up-mame-roms)  
-[Setting up MAME CHDs (Optional)](./Getting-Started#setting-up-mame-chds-optional)  
-[Setting up MAME Samples (Optional)](./Getting-Started#running-ael-for-the-first-time)  
-[Setting up MAME INI files (Optional)](./Getting-Started#running-ael-for-the-first-time)  
-[Setting up MAME DAT files (Optional)](./Getting-Started#running-ael-for-the-first-time)  
-[Setting up MAME Assets (Optional)](./Getting-Started#running-ael-for-the-first-time)  
-[Setting up Software Lists ROMs (Optional)](./Getting-Started#running-ael-for-the-first-time)  
-[Setting up Software Lists CHDs (Optional)](./Getting-Started#running-ael-for-the-first-time)  
-[Setting up Software Lists Assets (Optional)](./Getting-Started#running-ael-for-the-first-time)  
+[Setting up MAME ROMs](#setting-up-mame-roms)  
+[Setting up MAME CHDs (Optional)](#setting-up-mame-chds-optional)  
+[Setting up MAME Samples (Optional)](#running-ael-for-the-first-time)  
+[Setting up MAME INI files (Optional)](#running-ael-for-the-first-time)  
+[Setting up MAME DAT files (Optional)](#running-ael-for-the-first-time)  
+[Setting up MAME Assets (Optional)](#running-ael-for-the-first-time)  
+[Setting up Software Lists ROMs (Optional)](#running-ael-for-the-first-time)  
+[Setting up Software Lists CHDs (Optional)](#running-ael-for-the-first-time)  
+[Setting up Software Lists Assets (Optional)](#running-ael-for-the-first-time)  
 
-[Configuring AML](./Getting-started-bare-minimum#configuring-AML)  
+[Configuring AML](#configuring-AML)  
 [Setting up AML](#setting-up-aml-easy-mode)  
-[Setting up AML (Advanced mode)](./Getting-Started#setting-up-aml-advanced-mode)  
-[Getting started with AML](./Getting-started-bare-minimum#getting-started-with-AML)  
+[Setting up AML (Advanced mode)](#setting-up-aml-advanced-mode)  
+[Getting started with AML](#getting-started-with-AML)  
 
 ### Recommended directory layout
 
@@ -65,6 +65,14 @@ pluginspath               plugins
 languagepath              language
 swpath                    software
 ```
+
+### Notes for Windows users
+
+The instructions in this guide focus on Linux because it is the operating system used for development and testing. Windows users just need to transform the Linux paths and filenames to configure their setup. For example:
+
+| Linux path            | Windows path  |
+|-----------------------|---------------|
+| `/home/kodi/AML-ROMs` | `E:\AML-ROMs` |
 
 ### Setting up MAME ROM ZIPs
 
