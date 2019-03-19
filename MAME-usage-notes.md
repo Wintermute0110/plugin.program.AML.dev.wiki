@@ -2,59 +2,56 @@
 
 ## Important Keys ##
 
-Default control configuration file is `~/.mame/cfg/default.cfg`.
-Delete this file to restore all controls to its default values.
+Default control configuration file is `~/.mame/cfg/default.cfg`. Delete this file to restore all controls to its default values.
 
-More than one key or button can be mapped to each command.
-It is recommended to map joystick button and the default keyboard key.
+More than one key or button can be mapped to each command. It is recommended to map joystick button and the default keyboard key.
 
-ENTER plus ESC sets a command to `None`. ENTER plus ESC on a `None` command
-sets the command to its default value.
+<kbd>ENTER</kbd> plus <kbd>ESC</kbd> sets a command to `None`. <kbd>ENTER</kbd> plus <kbd>ESC</kbd> on a `None` command sets the command to its default value.
 
 What was the control to switch beteen keyboards when emulating computers???
 
 `Input (general)` - `User Interface`
 
-| Name           | Key    | Description           |
-|----------------|--------|-----------------------|
+| Name           | Key               | Description           |
+|----------------|-------------------|-----------------------|
 | `Config Menu`  | <kbd>TAB</kbd>    | Brings the MAME menu. |
 | `UI Up`        | <kbd>UP</kbd>     |
-| `UI Down`      | DOWN   |
-| `UI Left`      | LEFT   |
-| `UI Right`     | RIGHT  |
-| `UI Page Up`   | PGUP   |
-| `UI Page Down` | PGDN   |
-| `UI Select`    | RETURN | 
-| `UI Cancel`    | ESC    | Go back in menu. Exits MAME. |
+| `UI Down`      | <kbd>DOWN</kbd>   |
+| `UI Left`      | <kbd>LEFT</kbd>   |
+| `UI Right`     | <kbd>RIGHT</kbd>  |
+| `UI Page Up`   | <kbd>PGUP</kbd>   |
+| `UI Page Down` | <kbd>PGDN</kbd>   |
+| `UI Select`    | <kbd>RETURN</kbd> | 
+| `UI Cancel`    | <kbd>ESC</kbd>    | Go back in menu. Exits MAME. |
 
 `Input (general)` - `Player 1 Controls`
 
 | Name         | Key    |
 |--------------|--------|
 | `P1 Up`      | <kbd>UP</kbd> |
-| `P1 Down`    | DOWN  |
-| `P1 Left`    | LEFT |
-| `P1 Right`   | RIGHT |
-| `P1 Button1` | LCONTROL |
-| `P1 Button2` | LALT |
-| `P1 Button3` | SPACE |
-| `P1 Button4` | LSHIFT |
-| `P1 Button5` | Z |
-| `P1 Button6` | X |
-| `P1 Start`   | 1 |
-| `P1 Select`  | 5 |
+| `P1 Down`    | <kbd>DOWN</kbd>  |
+| `P1 Left`    | <kbd>LEFT</kbd> |
+| `P1 Right`   | <kbd>RIGHT</kbd> |
+| `P1 Button1` | <kbd>LCONTROL</kbd> |
+| `P1 Button2` | <kbd>LALT</kbd> |
+| `P1 Button3` | <kbd>SPACE</kbd> |
+| `P1 Button4` | <kbd>LSHIFT</kbd> |
+| `P1 Button5` | <kbd>Z</kbd> |
+| `P1 Button6` | <kbd>X</kbd> |
+| `P1 Start`   | <kbd>1</kbd> |
+| `P1 Select`  | <kbd>5</kbd> |
 
 `Input (general)` - `Other Controls`
 
 | Name             | Key    |
 |------------------|--------|
-| `1 Player Start` | 1 |
-| `Coin 1`         | 5 |
-| `Service`        | F2 |
+| `1 Player Start` | <kbd>1</kbd> |
+| `Coin 1`         | <kbd>5</kbd> |
+| `Service`        | <kbd>F2</kbd> |
 
 ## Recommended gamepad mapping ##
 
-| Name             | Key    |
+| Gamepad control name | Key    |
 |------------------|--------|
 | A | `P1 Button 1` |
 | B | `` |
