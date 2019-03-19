@@ -17,9 +17,10 @@ This is the recommended MAME directory layout. You have to create all the direct
 
 Place your compressed ROMs ZIP archives in the `/home/kodi/AML-ROMs/` directory.
 
-Remember to update your `mame.ini` configuration file to point to the correct directories where you have placed your ROMs, otherwise MAME won't work at all. If you are runing MAME as the `kodi` user then `mame.ini` will be located in `/home/kodi/.mame/mame.ini`
+Remember to update your `mame.ini` configuration file to point to the correct directories where you have placed your ROMs, otherwise MAME won't work at all.
 
 ```
+# File /home/kodi/.mame/mame.ini
 #
 # CORE SEARCH PATH OPTIONS
 #
@@ -39,19 +40,19 @@ The instructions in this guide focus on Linux because it is the operating system
 
 Open the **AML addon settings** and go to the **Paths** tab. For the basic setup you will need to configure the **MAME executable** and the **ROM path**.
 
-**[MAME executable]** Click on the **MAME executable** box and browse to the location of the MAME executable. In Linux typical locations are `/usr/bin/games/mame` or `/home/kodi/bin/mame`.
+**MAME executable** Click on the **MAME executable** box and browse to the location of the MAME executable. In Linux typical locations are `/usr/bin/games/mame` or `/home/kodi/bin/mame`.
 
-**[ROM path]** Click on the **ROM path** box and browse to the ROM ZIP directory `/home/kodi/AML-ROMs`.
+**ROM path** Click on the **ROM path** box and browse to the ROM ZIP directory `/home/kodi/AML-ROMs`.
 
-Once the MAME executable and the ROM path have been configured, click on the **OK** button.
+Once the **MAME executable** and the **ROM path** have been configured, click on the **OK** button.
 
 ### Setting up AML
 
 Browse and open AML, and you will be presented with the AML root window.
 
-In AML root window select any item, open the context menu (default key is `C`), and select **Setup plugin**. Then, execute **All in one step (Extract, Build and Scan)**. Depending of your computer, this process will take between 5 and 20 minutes.
+In AML root window select any item, open the context menu (default key is <kbd>C</kbd>), and select **Setup plugin**. Then, execute **All in one step (Extract, Build and Scan)**. Depending of your computer, this process will take between 5 and 20 minutes.
 
-If you like the technicalities, first AML extracts the MAME.xml database from MAME and counts the number of MAME machines. Then, MAME XML is converted into JSON format, strips out unneeded information to boost performance, generates the filter parent/clone lists. Finally, your ROM path will be scanned so AML is aware of the ROMs you have or not.
+If you like the technicalities, first AML extracts the MAME XML database from MAME executable and counts the number of MAME machines. Then, MAME XML is converted into several JSON databases, unneeded information is stripped out to boost performance, and several lists, like parent/clone, are generated. Finally, your ROM path will be scanned so AML is aware of the ROMs you have or not.
 
 ### Getting started with AML
 
