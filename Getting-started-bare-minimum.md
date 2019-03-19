@@ -40,15 +40,17 @@ The instructions in this guide focus on Linux because it is the operating system
 
 Open the **AML addon settings** and go to the **Paths** tab. For the basic setup you will need to configure the **MAME executable** and the **ROM path**.
 
-**MAME executable** Click on the **MAME executable** box and browse to the location of the MAME executable. In Linux typical locations are `/usr/bin/games/mame` or `/home/kodi/bin/mame`.
+Click on the **MAME executable** box and browse to the location of the MAME executable. In Linux typical locations are `/usr/bin/games/mame` or `/home/kodi/bin/mame`.
 
-**ROM path** Click on the **ROM path** box and browse to the ROM ZIP directory `/home/kodi/AML-ROMs`.
+Click on the **ROM path** box and browse to the ROM ZIP directory `/home/kodi/AML-ROMs`.
 
 Once the **MAME executable** and the **ROM path** have been configured, click on the **OK** button.
 
 ### Setting up AML
 
-Browse and open AML, and you will be presented with the AML root window.
+In Kodi, browse and open AML and you will be presented with the AML root window.
+
+![](shots/shot_root.png)
 
 In AML root window select any item, open the context menu (default key is <kbd>C</kbd>), and select **Setup plugin**. Then, execute **All in one step (Extract, Build and Scan)**. Depending of your computer, this process will take between 5 and 20 minutes.
 
