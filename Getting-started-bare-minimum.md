@@ -30,7 +30,7 @@ rompath                   /home/kodi/AML-ROMs
 
 ### Notes for Windows users
 
-The instructions in this guide focus on Linux because it is the operating system used for development and testing. Windows user need just to convert the paths to adapt this instructions. For example, if you install MAME in `E:\MAME\` then:
+The instructions in this guide focus on Linux because it is the operating system used for development and testing. Windows users just need to transform the Linux paths and filenames to configure their setup. For example:
 
 | Linux path            | Windows path  |
 |-----------------------|---------------|
