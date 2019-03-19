@@ -2,7 +2,7 @@
 
  * A running [Kodi](https://kodi.tv/) installation. Currently AML works well on Linux and Windows.
 
- * A working MAME installation. This includes the MAME program and associated files, the ROM ZIP files and the ROM artwork.
+ * A working MAME installation. This includes the MAME executable and associated files, the ROM ZIP files and the ROM artwork.
 
 ### Installing the stable version
 
@@ -40,7 +40,7 @@ version won't work well.
 
 ### Updating AML
 
-From time to time newer versions of AML will be released. If you are running the stable version of the addon installed from the Kodi Official Addon repository then AML will be updated automatically. After the upgrade, sometimes you will need to do something to complete the upgrade process. For example, rebuild the databases. Have a look at the release notes in [Advanced MAME Launcher thread](https://forum.kodi.tv/showthread.php?tid=304186) in the Kodi forum.
+From time to time newer versions of AML will be released. If you are running the stable version of the addon from the Kodi Official Addon repository then AML will be updated automatically. After the AML upgrade, sometimes you will need to do something, for example rebuilding the databases, to complete the upgrade process. Have a look at the release notes in [Advanced MAME Launcher thread](https://forum.kodi.tv/showthread.php?tid=304186) in the Kodi forum for more information about upgrading specific AML versions. In general, after an upgrade it is always a good idea to rebuild all the databases and scan everything.
 
 If you are running the development version you need to manually do the upgrade.
 
