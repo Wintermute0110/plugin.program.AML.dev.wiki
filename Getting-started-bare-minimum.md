@@ -38,13 +38,13 @@ The instructions in this guide focus on Linux because it is the operating system
 
 ### Configuring AML
 
-Open the **AML addon settings** and go to the **Paths** tab. For the basic setup you will need to configure the **MAME executable** and the **ROM path**.
+Open the *AML addon settings* and go to the *Paths* tab. For the basic setup you will need to configure the *MAME executable* and the *ROM path*.
 
-Click on the **MAME executable** box and browse to the location of the MAME executable. In Linux typical locations are `/usr/bin/games/mame` or `/home/kodi/bin/mame`.
+Click on the *MAME executable* box and browse to the location of the MAME executable. In Linux typical locations are `/usr/bin/games/mame` or `/home/kodi/bin/mame`.
 
-Click on the **ROM path** box and browse to the ROM ZIP directory `/home/kodi/AML-ROMs`.
+Click on the *ROM path* box and browse to the ROM ZIP directory `/home/kodi/AML-ROMs`.
 
-Once the **MAME executable** and the **ROM path** have been configured, click on the **OK** button.
+Once the *MAME executable* and the *ROM path* have been configured, click on the *OK* button.
 
 ### Setting up AML
 
@@ -54,7 +54,7 @@ In Kodi, browse and open AML and you will be presented with the AML root window.
 
 In the AML root window select any item, open the context menu (default key is <kbd>C</kbd>), and select *Setup plugin*. Then, execute *All in one step (Extract, Build and Scan)*. Depending of your computer, this process will take between 5 and 20 minutes.
 
-If you like the technicalities, first AML extracts the MAME XML database from MAME executable and counts the number of MAME machines. Then, MAME XML is converted into several JSON databases, unneeded information is stripped out to boost performance, and several lists, like parent/clone, are generated. Finally, your ROM path will be scanned so AML is aware of the ROMs you have or not.
+If you like the technicalities, first AML extracts the MAME XML database from MAME executable and counts the number of MAME machines. Then, the MAME XML is converted into several JSON databases, unneeded information is stripped out to boost performance, and several lists, like parent/clone, are generated. Finally, your ROM path will be scanned so AML is aware of the ROMs you have or not.
 
 ### Getting started with AML
 
