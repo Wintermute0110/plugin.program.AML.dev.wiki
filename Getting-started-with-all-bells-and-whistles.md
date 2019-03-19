@@ -1,8 +1,9 @@
-If you followed the steps in the [installation](Getting-Started-Installation) you should have a up and running Advanced Emulator Launcher plugin. Now it is time to configure it.
-
+This page describes how to configure AML with all the features and options available. Depending on the features you need, you may choose which of the optional features you want although it is recommended that you setup everything.
 
 #### Table of Contents
 [Recommended directory layout](./Getting-Started#recommended-directory-layout)  
+[Notes for Windows users](./Getting-started-bare-minimum#notes-for-Windows-users)  
+
 [Setting up MAME ROMs](./Getting-Started#setting-up-mame-roms)  
 [Setting up MAME CHDs (Optional)](./Getting-Started#setting-up-mame-chds-optional)  
 [Setting up MAME Samples (Optional)](./Getting-Started#running-ael-for-the-first-time)  
@@ -13,10 +14,10 @@ If you followed the steps in the [installation](Getting-Started-Installation) yo
 [Setting up Software Lists CHDs (Optional)](./Getting-Started#running-ael-for-the-first-time)  
 [Setting up Software Lists Assets (Optional)](./Getting-Started#running-ael-for-the-first-time)  
 
-[Setting up AML (Easy mode)](./Getting-Started#setting-up-aml-easy-mode)  
+[Configuring AML](./Getting-started-bare-minimum#configuring-AML)  
+[Setting up AML](#setting-up-aml-easy-mode)  
 [Setting up AML (Advanced mode)](./Getting-Started#setting-up-aml-advanced-mode)  
-
-
+[Getting started with AML](./Getting-started-bare-minimum#getting-started-with-AML)  
 
 ### Recommended directory layout
 
@@ -65,8 +66,7 @@ languagepath              language
 swpath                    software
 ```
 
-
-### Setting up MAME ROMs
+### Setting up MAME ROM ZIPs
 
 AML supports **merged**, **split** and **non-merged** ROM sets.
 
