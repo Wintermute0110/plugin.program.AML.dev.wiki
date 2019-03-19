@@ -52,13 +52,13 @@ In Kodi, browse and open AML and you will be presented with the AML root window.
 
 ![](shots/shot_root.png)
 
-In AML root window select any item, open the context menu (default key is <kbd>C</kbd>), and select **Setup plugin**. Then, execute **All in one step (Extract, Build and Scan)**. Depending of your computer, this process will take between 5 and 20 minutes.
+In the AML root window select any item, open the context menu (default key is <kbd>C</kbd>), and select *Setup plugin*. Then, execute *All in one step (Extract, Build and Scan)*. Depending of your computer, this process will take between 5 and 20 minutes.
 
 If you like the technicalities, first AML extracts the MAME XML database from MAME executable and counts the number of MAME machines. Then, MAME XML is converted into several JSON databases, unneeded information is stripped out to boost performance, and several lists, like parent/clone, are generated. Finally, your ROM path will be scanned so AML is aware of the ROMs you have or not.
 
 ### Getting started with AML
 
-Once the databases have been build you can start browsing all the MAME machines and launch machines. However, since you have not configured the INI files some of the filters in the root windows won't be available. MAME machines won't have any artwork displayed as well. The Software Lists browser will not be available because you didn't confiure the SL Hash path.
+Once the databases have been build you can start browsing all the MAME machines and launch your games. However, since you have not configured the INI files some of the filters in the root windows will not be available. MAME machines will not have any artwork displayed and the Software List browser will not be available.
 
 Go to [Browsing MAME machines](Browsing-MAME-machines) for more detailed instructions about AML usage.
 
