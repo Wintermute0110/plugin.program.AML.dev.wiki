@@ -58,8 +58,8 @@ If you like the technicalities, first AML extracts the MAME XML database from MA
 
 ### Getting started with AML
 
-Once the databases have been build you can start browsing all the MAME machines and launch your games. However, since you have not configured the INI files some of the filters in the root windows will not be available. MAME machines will not have any artwork displayed and the Software List browser will not be available.
+Once the databases have been built, you can start browsing all the MAME machines and launch your games. However, since you have not configured the DAT/INI files some of the filters in the root windows will not be available. MAME machines will not have any artwork displayed and the Software List browser will not be available.
 
-Go to [Browsing MAME machines](Browsing-MAME-machines) for more detailed instructions about AML usage.
+For more detailed instructions about AML usage head to [Browsing MAME machines](Browsing-MAME-machines).
 
 If you feel adventurous, then go to [Getting started with all bells and whistles](Getting-started-with-all-bells-and-whistles) and configure some of the optional stuff to enrich you AML experience.
