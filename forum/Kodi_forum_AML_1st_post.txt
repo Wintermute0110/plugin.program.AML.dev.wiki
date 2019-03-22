@@ -44,11 +44,11 @@ The answer is that you can use both! AML and AEL have been designed to work in t
 
 [size=large][b][color=#6b8e23]Installation & Downloads[/color][/b][/size]
 
-AML is now available on the [b]Kodi Official Addon Repository[/b]. To install it, go to [b]Settings[/b] and then to [b]Addon settings[/b], [b]Install from repository[/b].
+AML is now available on the [b]Kodi Official Addon Repository[/b]. To install it, go to [b]Settings[/b] and then to [b]Addon settings[/b], [b]Install from repository[/b]. AML is under the category [b]Program add-ons[/b] and [b]Game add-ons, Game providers[/b].
 
-[b]NOTE[/b] If you are upgrading to AML 0.9.8 from a previous version make sure you read the Release Notes first! The Release Notes links are in the third post of this thread.
+[b]NOTE[/b] If you are upgrading to AML 0.9.9 from a previous version make sure you read the Release Notes first! The Release Notes links are in the third post of this thread.
 
-[size=small]Development builds are also available from GitHub by clicking [url=https://github.com/Wintermute0110/plugin.program.AML.dev]HERE.[/url] You can have both the stable version and the development version installed on the same machine.[/size]
+[size=small]Development builds are also available from GitHub by clicking [url=https://github.com/Wintermute0110/plugin.program.AML.dev]HERE.[/url] You can have both the stable version and the development version installed on the same machine. They behave like different addons and do not inferfere with each other.[/size]
 
 [size=large][b][color=#6b8e23]Getting Started[/color][/b][/size]
 

@@ -22,6 +22,7 @@ You can use the [url=http://forum.kodi.tv/showthread.php?tid=288153]Kodi Logfile
 
 [size=large][b][color=#6b8e23]Release history (and release notes)[/color][/b][/size]
 [list=1]
+[*][url=https://forum.kodi.tv/showthread.php?tid=304186&pid=2837017#pid2837017]Advanced MAME Launcher 0.9.9[/url]
 [*][url=https://forum.kodi.tv/showthread.php?tid=304186&pid=2746400#pid2746400]Advanced MAME Launcher 0.9.8[/url]
 [*][url=https://forum.kodi.tv/showthread.php?tid=304186&pid=2741930#pid2741930]Advanced MAME Launcher 0.9.7[/url]
 [*][url=https://forum.kodi.tv/showthread.php?tid=304186&pid=2737745#pid2737745]Advanced MAME Launcher 0.9.6[/url]
