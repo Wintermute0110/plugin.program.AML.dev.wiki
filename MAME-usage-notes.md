@@ -2,15 +2,20 @@
 
 ## Important Keys ##
 
-Default control configuration file is `~/.mame/cfg/default.cfg`. Delete this file to restore all controls to its default values.
+ * The default control configuration file is `~/.mame/cfg/default.cfg`. Delete this file to restore 
+   all controls to its default values.
 
-More than one key or button can be mapped to each command. It is recommended to map joystick button and the default keyboard key.
+ * More than one key or button can be mapped to MAME virtual controls.
+   It is recommended to map a joystick button and simultaneously keep the default MAME keyboard
+   key mapped.
 
-<kbd>ENTER</kbd> plus <kbd>ESC</kbd> sets a command to `None`. <kbd>ENTER</kbd> plus <kbd>ESC</kbd> on a `None` command sets the command to its default value.
+ * <kbd>ENTER</kbd> + <kbd>ESC</kbd> sets a command to `None`.
+
+ * <kbd>ENTER</kbd> + <kbd>ESC</kbd> on a `None` command sets the command to its default value.
 
 What was the control to switch beteen keyboards when emulating computers???
 
-Menu `Input (general)`, submenu `User Interface`.
+**Menu `Input (general)`, submenu `User Interface`**
 
 | Name           | Key               | Description           |
 |----------------|-------------------|-----------------------|
@@ -24,7 +29,7 @@ Menu `Input (general)`, submenu `User Interface`.
 | `UI Select`    | <kbd>RETURN</kbd> | 
 | `UI Cancel`    | <kbd>ESC</kbd>    | Go back in menu. Exits MAME. |
 
-Menu `Input (general)`, submenu `Player 1 Controls`.
+**Menu `Input (general)`, submenu `Player 1 Controls`**
 
 | Name         | Key    |
 |--------------|--------|
@@ -41,7 +46,7 @@ Menu `Input (general)`, submenu `Player 1 Controls`.
 | `P1 Start`   | <kbd>1</kbd> |
 | `P1 Select`  | <kbd>5</kbd> |
 
-Menu `Input (general)`, submenu `Other Controls`.
+**Menu `Input (general)`, submenu `Other Controls`**
 
 | Name             | Key    |
 |------------------|--------|
@@ -51,26 +56,25 @@ Menu `Input (general)`, submenu `Other Controls`.
 
 ## Recommended gamepad mapping ##
 
-![Gamepad](img/MAME_gamepad_grumbel.svg)
-
 <img src="https://raw.githubusercontent.com/wiki/Wintermute0110/plugin.program.AML.dev/img/MAME_gamepad_grumbel.svg" width="75%">
 
-| Gamepad control name | Key    |
-|----------------------|--------|
-| A | `P1 Button 1` |
-| B | `` |
-| X | `` |
-| Y | `` |
-| SELECT        | `Coin 1`           |
-| START         | `1 Player Start`   |
-| GUIDE         | `UI Cancel`        |
-| Left Bumper   | `P1 Button 5` and `UI Page Up`   |
-| Right Bumper  | `P1 Button 6` and `UI Page Down` |
-| Left Trigger  |  |
-| Right Trigger |  |
-| Left Thumb    | `Service`     |
-| Right Thumb   | `Config Menu` |
-| Dpad Up       |
-| Dpad Down     |
-| Dpad Left     |
-| Dpad Right    |
+
+| Name       | Kodi name     | MAME control                     |
+|------------|---------------|----------------------------------|
+| B          | A             | `P1 Button 1`                    |
+| A          | B             | `P1 Button 2`                    |
+| Y          | X             | `P1 Button 3`                    |
+| X          | Y             | `P1 Button 4`                    |
+| SELECT     | Select        | `Coin 1` and console select      |
+| GUIDE      | Guide         | `UI Cancel`                      |
+| START      | Start         | `1 Player Start` and console start |
+| L1         | Left Bumper   | `P1 Button 5` and `UI Page Up`   |
+| R1         | Right Bumper  | `P1 Button 6` and `UI Page Down` |
+| L2         | Left Trigger  | `P1 Button 7`                    |
+| R2         | Right Trigger | `P1 Button 8`                    |
+| L3         | Left Thumb    | `Service` and UI keyboard ...    |
+| R3         | Right Thumb   | `Config Menu`                    |
+| Dpad Up    | Dpad Up       | `P1 Up`                          |
+| Dpad Down  | Dpad Down     | `P1 Down`                        |
+| Dpad Left  | Dpad Left     | `P1 Left`                        |
+| Dpad Right | Dpad Right    | `P1 Right`                       |
