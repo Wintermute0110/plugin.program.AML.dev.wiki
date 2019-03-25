@@ -8,7 +8,7 @@ AML's root window looks like this:
 
 ![Screenshot](shots/shot_root.png)
 
-The number of MAME Machines, about 40,000, is astonishingly big and it would be not practical nor convenient to browse all of them on the same list. Hence, AML includes a set of filters that will show only the Machines that meet the filtering condition. There are 4 kinds of such filters:
+The number of MAME Machines, about 40,000, is astonishingly big and it would be not practical nor convenient to browse all of them on the same list. Hence, AML includes a set of filters that will show only the Machines that meet the filtering condition. There are four kinds of MAME filters:
 
   1. **Main filters** Machines (with coin slot), Machines (no coin slot), Machines (mechanical) and Machines (dead).
 
@@ -21,8 +21,6 @@ The number of MAME Machines, about 40,000, is astonishingly big and it would be 
   3. **Catalog filters** Machines by Category, Machines by Manufacturer, etc.
 
      When you enter these filters you are shown a catalog defined by the filter. For example, if you enter the Machines by Manufacturer filter you are presented with a list of all manufacturers, if you enter one manufacturer then the whole list of Parent machines by that manufacturer is shown.
-
-  4. **Software Lists** Allows you to navigate the ROMs defined on each Software List database.
 
 ### MAME Parent machine list ###
 
@@ -60,6 +58,12 @@ R You have the ROMs/CHDs/Samples/SLs (you can run the machine)
 [/syntax]
 ```
 
+#### Device flag ####
+
+
+#### Clone flag ####
+
+
 #### Driver status flag ####
 
 The Driver status flag reports about the quality of the emulation of the Machine. It may have any of these 3 values.
@@ -75,3 +79,21 @@ empty Driver status is Good
 When you enter any parent Machine a new window containing both the Parent and Clone Machines is shown. If you click on any Machine in the Parent/Clone list MAME will be launched to play that Machine. Note that you will need to have the corresponding ROMs/CHDs to execute the Machine.
 
 ![Screenshot](shots/shot_MAME_pclone_list.png)
+
+### MAME machine context menu ###
+
+*Describe the context menus when activated over a MAME machine.*
+
+### Customisation and options ###
+
+#### Machine display ####
+
+*Describe the settings options to display working, non-working, mature, etc., in AML settings.*
+
+#### Filter display ####
+
+*Describe how to activate/deactivate the filters in AML settings.*
+
+#### Machine listing mode ####
+
+*Describe the Parent/Clone*
