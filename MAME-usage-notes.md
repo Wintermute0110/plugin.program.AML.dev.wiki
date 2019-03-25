@@ -53,6 +53,8 @@ What was the control to switch beteen keyboards when emulating computers???
 
 ![Gamepad](img/MAME_gamepad_grumbel.svg)
 
+<img src="https://raw.githubusercontent.com/wiki/Wintermute0110/plugin.program.AML.dev/img/MAME_gamepad_grumbel.svg" width="50%">
+
 | Gamepad control name | Key    |
 |------------------|--------|
 | A | `P1 Button 1` |
