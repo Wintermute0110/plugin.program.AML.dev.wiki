@@ -59,8 +59,8 @@ What was the control to switch beteen keyboards when emulating computers???
 <img src="https://raw.githubusercontent.com/wiki/Wintermute0110/plugin.program.AML.dev/img/MAME_gamepad_grumbel.svg" width="75%">
 
 
-| Name       | Kodi name     | MAME control                     |
-|------------|---------------|----------------------------------|
+| Retropad name | Kodi name     | MAME control                     |
+|---------------|---------------|----------------------------------|
 | B          | A             | `P1 Button 1`                    |
 | A          | B             | `P1 Button 2`                    |
 | Y          | X             | `P1 Button 3`                    |
