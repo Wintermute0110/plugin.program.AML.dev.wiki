@@ -51,6 +51,8 @@ What was the control to switch beteen keyboards when emulating computers???
 
 ## Recommended gamepad mapping ##
 
+![Gamepad](img/MAME_gamepad_grumbel.svg)
+
 | Gamepad control name | Key    |
 |------------------|--------|
 | A | `P1 Button 1` |
