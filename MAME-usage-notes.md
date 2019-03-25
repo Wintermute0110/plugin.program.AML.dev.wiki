@@ -10,7 +10,7 @@ More than one key or button can be mapped to each command. It is recommended to 
 
 What was the control to switch beteen keyboards when emulating computers???
 
-`Input (general)` - `User Interface`
+Menu `Input (general)`, submenu `User Interface`.
 
 | Name           | Key               | Description           |
 |----------------|-------------------|-----------------------|
@@ -24,7 +24,7 @@ What was the control to switch beteen keyboards when emulating computers???
 | `UI Select`    | <kbd>RETURN</kbd> | 
 | `UI Cancel`    | <kbd>ESC</kbd>    | Go back in menu. Exits MAME. |
 
-`Input (general)` - `Player 1 Controls`
+Menu `Input (general)`, submenu `Player 1 Controls`.
 
 | Name         | Key    |
 |--------------|--------|
@@ -41,7 +41,7 @@ What was the control to switch beteen keyboards when emulating computers???
 | `P1 Start`   | <kbd>1</kbd> |
 | `P1 Select`  | <kbd>5</kbd> |
 
-`Input (general)` - `Other Controls`
+Menu `Input (general)`, submenu `Other Controls`.
 
 | Name             | Key    |
 |------------------|--------|
@@ -53,10 +53,10 @@ What was the control to switch beteen keyboards when emulating computers???
 
 ![Gamepad](img/MAME_gamepad_grumbel.svg)
 
-<img src="https://raw.githubusercontent.com/wiki/Wintermute0110/plugin.program.AML.dev/img/MAME_gamepad_grumbel.svg" width="50%">
+<img src="https://raw.githubusercontent.com/wiki/Wintermute0110/plugin.program.AML.dev/img/MAME_gamepad_grumbel.svg" width="75%">
 
 | Gamepad control name | Key    |
-|------------------|--------|
+|----------------------|--------|
 | A | `P1 Button 1` |
 | B | `` |
 | X | `` |
